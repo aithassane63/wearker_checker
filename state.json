@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 3,
+  "consecutive_failures": 7,
   "failure_alert_sent": true,
   "initialized": true,
   "last_heartbeat": "2026-12-23T15:35:24.644427+00:00",
